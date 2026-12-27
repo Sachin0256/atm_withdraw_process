@@ -9,5 +9,3 @@
 
 #         acHolder = name,
 #         print(f"Hi! {nameOfHolder} Your Available Balance is Lower then Min. Ac Balance")
-
-name = 'its only checking'
